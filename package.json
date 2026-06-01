@@ -83,6 +83,6 @@
 		"typescript-eslint": "^8.20.0",
 		"unplugin-swc": "^1.5.9",
 		"vite-tsconfig-paths": "^6.0.3",
-		"vitest": "^4.0.16"
+		"vitest": "^4.1.0"
 	}
 }
